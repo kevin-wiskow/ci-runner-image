@@ -5,7 +5,7 @@
 # No secrets. Every download is pinned by version and SHA-256, the base by digest.
 
 # actions/runner 2.338.2 (multi-arch index digest, checked 2026-11-13)
-FROM ghcr.io/actions/actions-runner:2.338.2@sha256:6d0b2d80d80f143f77dcb676e50920100bbb547e39e883454d57f45ab8c31300
+FROM ghcr.io/actions/actions-runner:2.339.1@sha256:c42d2486c3e48af611257202bf1616cceaa916d5b56d5a1c84a5a138d206e84f
 
 LABEL org.opencontainers.image.source="https://github.com/kevin-wiskow/ci-runner-image" \
       org.opencontainers.image.description="ARC runner image with Go, build-essential, python3-venv, Compose and America/Chicago"
